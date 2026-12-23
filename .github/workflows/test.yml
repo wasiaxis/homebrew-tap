@@ -1,0 +1,20 @@
+name: test
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Install from this tap
+        run: |
+          command -v brew || eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+          export PATH="/home/linuxbrew/.linuxbrew/bin:$PATH"
+          brew tap wasiaxis/tap
+          brew trust wasiaxis/tap || true
+          brew install wasiaxis/tap/limitrelay
+          brew test wasiaxis/tap/limitrelay
