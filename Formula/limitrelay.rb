@@ -3,7 +3,7 @@ class Limitrelay < Formula
   homepage "https://github.com/wasiaxis/limitrelay"
   url "https://github.com/wasiaxis/limitrelay/archive/refs/tags/v0.2.1.tar.gz"
   sha256 "1a8b9d79cf34ba121806bad4b1818a647a6967eb40c92bbde9dcb9fbbcf20a54"
-  license "MIT"
+  license "Apache-2.0"
 
   depends_on "node"
 
