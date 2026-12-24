@@ -10,6 +10,7 @@ class Limitrelay < Formula
   def install
     libexec.install Dir["*"], ".claude-plugin"
     bin.install_symlink libexec/"bin/limitrelay.js" => "limitrelay"
+    bin.install_symlink libexec/"bin/limitrelay.js" => "lmr"
   end
 
   def caveats
@@ -21,5 +22,6 @@ class Limitrelay < Formula
 
   test do
     assert_match "limitrelay", shell_output("#{bin}/limitrelay --help")
+    assert_match "limitrelay", shell_output("#{bin}/lmr --help")
   end
 end
