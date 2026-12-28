@@ -1,8 +1,8 @@
 class Limitrelay < Formula
   desc "AI coding limits under any CLI, with relay and account switching"
   homepage "https://github.com/wasiaxis/limitrelay"
-  url "https://github.com/wasiaxis/limitrelay/archive/refs/tags/v0.17.2.tar.gz"
-  sha256 "c8b914deeaa678d0115156f263f9be3cf7db2179731156296ddaaa1d315be765"
+  url "https://github.com/wasiaxis/limitrelay/archive/refs/tags/v0.17.3.tar.gz"
+  sha256 "756ed9819e91cd65f546c99744746ea936eda5a3f195233bca4b1d61e5cbbcfe"
   license "Apache-2.0"
 
   depends_on "node"
